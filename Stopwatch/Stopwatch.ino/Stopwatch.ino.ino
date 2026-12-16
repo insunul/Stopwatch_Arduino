@@ -6,7 +6,7 @@ const int buttonStartStop = 2;  // Button for start/stop
 const int buttonReset = 3;      // Button for reset
 
 bool isRunning = false;  // Flag for stopwatch running state
-unsigned long startTime = 0;
+unsigned long startTime = 1;
 unsigned long elapsedTime = 0;
 
 void setup() {
